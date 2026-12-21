@@ -13,6 +13,13 @@ A web-based blood bank management system that connects blood banks, donors and s
 - Emergency notifications
 
 ### Screenshots
+<img width="1904" height="891" alt="home" src="https://github.com/user-attachments/assets/f6d7fde7-da8c-4154-9f66-97d3e655c41a" />
+<img width="1899" height="861" alt="about" src="https://github.com/user-attachments/assets/61f5693c-3475-4c6a-a25a-151811db7660" />
+<img width="1903" height="880" alt="registeration" src="https://github.com/user-attachments/assets/56be5536-e703-44ed-a47e-4c26f28ec669" />
+<img width="1891" height="732" alt="search blood donor" src="https://github.com/user-attachments/assets/aa8869bd-b764-4cbb-a4a1-7966c79333ee" />
+<img width="1903" height="888" alt="admin dashoard" src="https://github.com/user-attachments/assets/91201ec0-1961-447c-a2b6-e5e8b4f09fa8" />
+<img width="1895" height="872" alt="donor dashboard" src="https://github.com/user-attachments/assets/7195be34-a33e-4178-9816-66527a11e521" />
+
 
 
 ## Built with
