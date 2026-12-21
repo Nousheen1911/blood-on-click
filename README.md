@@ -1,21 +1,29 @@
 # Blood on Click
+
 A web-based blood bank management system that connects blood banks, donors and seekers. Final year project.
 
- ## Features
+<img width="900" alt="Blood on Click home page" src="https://github.com/user-attachments/assets/f6d7fde7-da8c-4154-9f66-97d3e655c41a" />
+
+## Features
 
 - Blood bank and donor management
 - Quick blood search by blood group
 - Blood stock management
 - Emergency notifications
 
-### Screenshots
-<img width="1904" height="891" alt="home" src="https://github.com/user-attachments/assets/f6d7fde7-da8c-4154-9f66-97d3e655c41a" />
-<img width="1899" height="861" alt="about" src="https://github.com/user-attachments/assets/61f5693c-3475-4c6a-a25a-151811db7660" />
-<img width="1903" height="880" alt="registeration" src="https://github.com/user-attachments/assets/56be5536-e703-44ed-a47e-4c26f28ec669" />
-<img width="1891" height="732" alt="search blood donor" src="https://github.com/user-attachments/assets/aa8869bd-b764-4cbb-a4a1-7966c79333ee" />
-<img width="1903" height="888" alt="admin dashoard" src="https://github.com/user-attachments/assets/91201ec0-1961-447c-a2b6-e5e8b4f09fa8" />
-<img width="1895" height="872" alt="donor dashboard" src="https://github.com/user-attachments/assets/7195be34-a33e-4178-9816-66527a11e521" />
+## Screenshots
 
+| Registration | Search blood donor |
+|---|---|
+| <img alt="Registration page" src="https://github.com/user-attachments/assets/56be5536-e703-44ed-a47e-4c26f28ec669" /> | <img alt="Search blood donor page" src="https://github.com/user-attachments/assets/aa8869bd-b764-4cbb-a4a1-7966c79333ee" /> |
+
+| Admin dashboard | Donor dashboard |
+|---|---|
+| <img alt="Admin dashboard" src="https://github.com/user-attachments/assets/91201ec0-1961-447c-a2b6-e5e8b4f09fa8" /> | <img alt="Donor dashboard" src="https://github.com/user-attachments/assets/7195be34-a33e-4178-9816-66527a11e521" /> |
+
+| About |
+|---|
+| <img width="600" alt="About page" src="https://github.com/user-attachments/assets/61f5693c-3475-4c6a-a25a-151811db7660" /> |
 
 ## Built with
 
