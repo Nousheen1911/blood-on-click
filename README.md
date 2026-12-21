@@ -24,7 +24,7 @@ A web-based blood bank management system that connects blood banks, donors and s
 | About | Donor Login
 |---|---|
 
-| <img width="600" alt="About page" src="https://github.com/user-attachments/assets/61f5693c-3475-4c6a-a25a-151811db7660" /> |<img width="1893" height="797" alt="donor login" src="https://github.com/user-attachments/assets/1464ab03-02a3-4657-a062-93ddd4dc39a4" /> |
+| <img width="600" alt="About page" src="https://github.com/user-attachments/assets/61f5693c-3475-4c6a-a25a-151811db7660" /> |<img width="600" alt="donor login" src="https://github.com/user-attachments/assets/1464ab03-02a3-4657-a062-93ddd4dc39a4" /> |
 
 ## Built with
 
