@@ -1,3 +1,4 @@
+<img width="1904" height="891" alt="home" src="https://github.com/user-attachments/assets/466257af-3e24-44ed-b262-4f834d28a4eb" />
 # Blood on Click
 
 A web-based blood bank management system that connects blood banks, donors and seekers. Final year project.
@@ -10,6 +11,9 @@ A web-based blood bank management system that connects blood banks, donors and s
 - Quick blood search by blood group
 - Blood stock management
 - Emergency notifications
+
+### Screenshots
+
 
 ## Built with
 
